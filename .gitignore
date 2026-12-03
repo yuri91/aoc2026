@@ -2,4 +2,3 @@
 day*/input*.txt
 # your session cookie
 .session
-node_modules/
