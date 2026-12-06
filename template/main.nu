@@ -2,7 +2,7 @@
 
 const DEFAULT = path self input.txt
 
-def parse [ input: path ]: nothing -> list<string> {
+def parse-input [ input: path ]: nothing -> list<string> {
   open $input | lines
 }
 
@@ -15,6 +15,6 @@ def part2 [ ]: list<string> -> int {
 }
 
 def main [ input: path = $DEFAULT ] {
-  let input = parse $input
+  let input = parse-input $input
   [ ($input | part1) ($input | part2) ]
 }
